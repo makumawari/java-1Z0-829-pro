@@ -1,0 +1,170 @@
+site_name: "Java Silver & Gold — Lộ trình luyện thi"
+site_description: "Ôn thi Java SE 11 Silver (1Z0-815) & Gold (1Z0-816) theo chuẩn thị trường Nhật Bản"
+site_url: https://makumawari.github.io/java-1Z0-829-pro/
+repo_url: https://github.com/makumawari/java-1Z0-829-pro
+repo_name: makumawari/java-1Z0-829-pro
+docs_dir: docs
+
+theme:
+  name: material
+  language: vi
+  palette:
+    - media: "(prefers-color-scheme: light)"
+      scheme: default
+      primary: indigo
+      toggle:
+        icon: material/brightness-7
+        name: Chuyển sang chế độ tối
+    - media: "(prefers-color-scheme: dark)"
+      scheme: slate
+      primary: indigo
+      toggle:
+        icon: material/brightness-4
+        name: Chuyển sang chế độ sáng
+  features:
+    - navigation.tabs
+    - navigation.sections
+    - navigation.top
+    - navigation.indexes
+    - navigation.footer
+    - search.suggest
+    - search.highlight
+    - content.code.copy
+    - toc.follow
+
+markdown_extensions:
+  - admonition
+  - tables
+  - toc:
+      permalink: true
+  - pymdownx.highlight
+  - pymdownx.superfences
+  - pymdownx.inlinehilite
+
+plugins:
+  - search
+
+nav:
+  - Trang chủ: index.md
+  - Tổng quan kỳ thi: 00-exam-overview.md
+  - Đề mock & tài liệu: mock-exam-resources.md
+  - "🥈 Silver (1Z0-815)":
+    - "Mục lục": silver/README.md
+    - "01. Building Blocks":
+      - "Môi trường Java (JDK/JRE/JVM)": silver/01-building-blocks/01-moi-truong-java.md
+      - "Cấu trúc một Class": silver/01-building-blocks/02-cau-truc-class.md
+      - "Viết phương thức main()": silver/01-building-blocks/03-phuong-thuc-main.md
+      - "Package Declarations và Imports": silver/01-building-blocks/04-package-import.md
+      - "Tạo Object (Constructors, Instance Initializer)": silver/01-building-blocks/05-tao-doi-tuong.md
+      - "Kiểu dữ liệu (Primitive & Reference Types)": silver/01-building-blocks/06-kieu-du-lieu.md
+      - "Khai báo biến (Identifiers)": silver/01-building-blocks/07-khai-bao-bien.md
+      - "Khởi tạo biến (var, local/instance/class variable)": silver/01-building-blocks/08-khoi-tao-bien.md
+      - "Phạm vi biến (Variable Scope)": silver/01-building-blocks/09-pham-vi-bien.md
+      - "Hủy đối tượng (Garbage Collection)": silver/01-building-blocks/10-huy-doi-tuong.md
+    - "02. Operators":
+      - "Toán tử & thứ tự ưu tiên": silver/02-operators/01-thu-tu-uu-tien.md
+      - "Toán tử một ngôi": silver/02-operators/02-toan-tu-mot-ngoi.md
+      - "Toán tử số học & Numeric Promotion": silver/02-operators/03-toan-tu-hai-ngoi-so-hoc.md
+      - "Gán giá trị & Ép kiểu": silver/02-operators/04-gan-gia-tri-ep-kieu.md
+      - "So sánh giá trị": silver/02-operators/05-so-sanh-gia-tri.md
+      - "Toán tử ba ngôi": silver/02-operators/06-toan-tu-ba-ngoi.md
+    - "03. Making Decisions":
+      - "if/else & Pattern Matching với instanceof": silver/03-making-decisions/01-if-else-pattern-matching.md
+      - "switch Statement & switch Expression": silver/03-making-decisions/02-switch.md
+      - "Vòng lặp while / do-while": silver/03-making-decisions/03-vong-lap-while.md
+      - "Vòng lặp for & for-each": silver/03-making-decisions/04-vong-lap-for.md
+      - "Nested Loop, Label, break/continue/return": silver/03-making-decisions/05-break-continue-nested-loop.md
+    - "04. Core APIs":
+      - "Lớp String": silver/04-core-apis/01-string.md
+      - "Lớp StringBuilder": silver/04-core-apis/02-stringbuilder.md
+      - "Equality, == vs equals(), String Pool": silver/04-core-apis/03-equality-string-pool.md
+      - "Mảng (Arrays)": silver/04-core-apis/04-arrays.md
+      - "Math API": silver/04-core-apis/05-math.md
+      - "Date & Time API": silver/04-core-apis/06-date-time.md
+    - "05. Methods":
+      - "Thiết kế phương thức": silver/05-methods/01-thiet-ke-phuong-thuc.md
+      - "Biến Local & Instance, final và Effectively Final": silver/05-methods/02-bien-local-instance.md
+      - "Varargs": silver/05-methods/03-varargs.md
+      - "Access Modifiers": silver/05-methods/04-access-modifiers.md
+      - "static — Field, Method, Initializer, Import": silver/05-methods/05-static.md
+      - "Truyền dữ liệu giữa các Method": silver/05-methods/06-truyen-du-lieu.md
+      - "Nạp chồng phương thức (Overloading)": silver/05-methods/07-nap-chong-phuong-thuc.md
+    - "06. Class Design":
+      - "Kế thừa (Inheritance) cơ bản": silver/06-class-design/01-ke-thua.md
+      - "Tạo Class, this và super Reference": silver/06-class-design/02-tao-class-this-super.md
+      - "Constructor: this(), super(), default constructor": silver/06-class-design/03-constructor.md
+      - "Thứ tự khởi tạo đầy đủ": silver/06-class-design/04-thu-tu-khoi-tao.md
+      - "Override, Hide Method/Variable, final": silver/06-class-design/05-override-hide-final.md
+      - "Abstract Class": silver/06-class-design/06-abstract-class.md
+      - "Tạo đối tượng Immutable": silver/06-class-design/07-immutable-object.md
+  - "🥇 Gold (1Z0-816)":
+    - "Mục lục": gold/README.md
+    - "07. Beyond Classes":
+      - "Interface — Abstract/Default/Static/Private Method": gold/07-beyond-classes/01-interface.md
+      - "Enum": gold/07-beyond-classes/02-enum.md
+      - "Sealed Class (Java 17)": gold/07-beyond-classes/03-sealed-class.md
+      - "Record": gold/07-beyond-classes/04-record.md
+      - "Nested Class (Inner, Static Nested, Local, Anonymous)": gold/07-beyond-classes/05-nested-class.md
+      - "Polymorphism": gold/07-beyond-classes/06-polymorphism.md
+    - "08. Lambdas & Functional Interfaces":
+      - "Cú pháp Lambda": gold/08-lambdas-functional-interfaces/01-lambda-syntax.md
+      - "Functional Interface & Quy tắc SAM": gold/08-lambdas-functional-interfaces/02-functional-interface.md
+      - "Method Reference (::)": gold/08-lambdas-functional-interfaces/03-method-reference.md
+      - "Functional Interface có sẵn (java.util.function)": gold/08-lambdas-functional-interfaces/04-built-in-functional-interfaces.md
+      - "Biến trong Lambda": gold/08-lambdas-functional-interfaces/05-bien-trong-lambda.md
+    - "09. Collections & Generics":
+      - "Collection API chung": gold/09-collections-generics/01-collection-common-api.md
+      - "List Interface (ArrayList, LinkedList)": gold/09-collections-generics/02-list.md
+      - "Set Interface (HashSet, TreeSet)": gold/09-collections-generics/03-set.md
+      - "Queue & Deque Interface": gold/09-collections-generics/04-queue-deque.md
+      - "Map Interface (HashMap, TreeMap)": gold/09-collections-generics/05-map.md
+      - "So sánh các loại Collection": gold/09-collections-generics/06-so-sanh-collection-types.md
+      - "Sắp xếp: Comparable & Comparator": gold/09-collections-generics/07-sap-xep-comparable-comparator.md
+      - "Generics: Class, Type Erasure, Bounded Wildcard": gold/09-collections-generics/08-generics.md
+    - "10. Streams":
+      - "Optional": gold/10-streams/01-optional.md
+      - "Stream Pipeline: Source, Intermediate, Terminal": gold/10-streams/02-stream-pipeline-co-ban.md
+      - "Primitive Stream (IntStream, LongStream, DoubleStream)": gold/10-streams/03-primitive-streams.md
+      - "Advanced Stream: Optional Chaining, Collectors nâng cao": gold/10-streams/04-advanced-stream-collectors.md
+    - "11. Exceptions & Localization":
+      - "Phân loại Exception: Checked, Unchecked, Error": gold/11-exceptions-localization/01-loai-exception.md
+      - "Các lớp Exception thường gặp": gold/11-exceptions-localization/02-exception-classes.md
+      - "try/catch/finally, Multi-catch": gold/11-exceptions-localization/03-try-catch-finally.md
+      - "Try-with-Resources": gold/11-exceptions-localization/04-try-with-resources.md
+      - "Định dạng số & ngày tháng": gold/11-exceptions-localization/05-dinh-dang-so-ngay-thang.md
+      - "Internationalization & Locale": gold/11-exceptions-localization/06-internationalization-locale.md
+      - "Resource Bundle & Properties": gold/11-exceptions-localization/07-resource-bundle.md
+    - "12. Modules":
+      - "Giới thiệu Java Platform Module System (JPMS)": gold/12-modules/01-gioi-thieu-module.md
+      - "Tạo, biên dịch, chạy và đóng gói Module": gold/12-modules/02-tao-chay-module.md
+      - "exports và requires — nhiều Module phối hợp": gold/12-modules/03-exports-requires.md
+      - "exports to, requires transitive, opens": gold/12-modules/04-module-declaration-nang-cao.md
+      - "Service: provides, uses, ServiceLoader": gold/12-modules/05-service-provider.md
+      - "Khám phá Module: describe-module, jdeps, jlink": gold/12-modules/06-kham-pha-module.md
+      - "3 loại Module: Named, Automatic, Unnamed": gold/12-modules/07-loai-module.md
+      - "Migrate ứng dụng sang Module": gold/12-modules/08-migrate-application.md
+    - "13. Concurrency":
+      - "Thread cơ bản: Runnable, Thread, vòng đời, daemon": gold/13-concurrency/01-thread-co-ban.md
+      - "Concurrency API: ExecutorService, Callable, Future": gold/13-concurrency/02-concurrency-api-executorservice.md
+      - "Viết code Thread-safe: volatile, Atomic, synchronized, Lock": gold/13-concurrency/03-thread-safe.md
+      - "Concurrent Collections": gold/13-concurrency/04-concurrent-collections.md
+      - "Vấn đề Threading: Deadlock, Starvation, Livelock, Race Condition": gold/13-concurrency/05-threading-problems.md
+      - "Parallel Stream": gold/13-concurrency/06-parallel-streams.md
+    - "14. I/O":
+      - "File & Path — Tạo tham chiếu tới file/thư mục": gold/14-io/01-file-path.md
+      - "Thao tác trên File và Path (NIO.2)": gold/14-io/02-thao-tac-file-path.md
+      - "I/O Stream cơ bản: Byte vs Character, Low-level vs High-level": gold/14-io/03-io-stream-co-ban.md
+      - "Đọc & Ghi File (I/O Stream và Files/NIO.2)": gold/14-io/04-doc-ghi-file.md
+      - "Serialization": gold/14-io/05-serialization.md
+      - "Tương tác người dùng: System.in/out/err, Console": gold/14-io/06-tuong-tac-nguoi-dung.md
+      - "API nâng cao: mark/reset, File Attributes, walk/find": gold/14-io/07-advanced-api.md
+      - "Tổng ôn Key APIs của Chương I/O": gold/14-io/08-review-key-apis.md
+    - "15. JDBC":
+      - "Relational Database & SQL cơ bản": gold/15-jdbc/01-relational-database-sql.md
+      - "5 Interface cốt lõi của JDBC": gold/15-jdbc/02-jdbc-interfaces.md
+      - "Kết nối Database: JDBC URL & DriverManager": gold/15-jdbc/03-ket-noi-database.md
+      - "PreparedStatement: execute, bind variable": gold/15-jdbc/04-preparedstatement.md
+      - "ResultSet: duyệt và đọc dữ liệu": gold/15-jdbc/05-resultset.md
+      - "CallableStatement: gọi Stored Procedure": gold/15-jdbc/06-callablestatement.md
+      - "Transaction: commit, rollback, savepoint": gold/15-jdbc/07-transaction.md
+      - "Đóng tài nguyên JDBC đúng cách": gold/15-jdbc/08-dong-tai-nguyen.md
