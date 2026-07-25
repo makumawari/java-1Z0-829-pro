@@ -79,6 +79,12 @@ Project dùng Maven, target Java 17 (tương thích code Java 11 dùng trong bà
 mvn -q compile
 ```
 
-## Nguồn tham khảo sách gốc
+## Nguồn tham khảo
 
-- [OCP Oracle Certified Professional Java SE 17 Developer Study Guide (Wiley)](https://www.wiley.com/en-us/OCP+Oracle+Certified+Professional+Java+SE+17+Developer+Study+Guide%3A+Exam+1Z0+829-p-9781119864585)
+- [khoahd7621/oracle-certified-professional-java-se-17-practice](https://github.com/khoahd7621/oracle-certified-professional-java-se-17-practice) —
+  repo chứa bộ ghi chú & code mẫu OCP Java SE 17 gốc, dùng làm nguồn để chuyển thể nội dung
+  `reading/`, `images/`, `src/` trong dự án này.
+- [makumawari/java-backend-interview-handbook](https://github.com/makumawari/java-backend-interview-handbook) —
+  nguồn cảm hứng cho cấu trúc "mỗi chủ đề một bài học chuẩn hoá".
+- [OCP Oracle Certified Professional Java SE 17 Developer Study Guide (Wiley)](https://www.wiley.com/en-us/OCP+Oracle+Certified+Professional+Java+SE+17+Developer+Study+Guide%3A+Exam+1Z0+829-p-9781119864585) —
+  sách gốc mà repo tham khảo ở trên dựa theo.
